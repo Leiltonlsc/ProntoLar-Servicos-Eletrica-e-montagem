@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ProntoLar Serviços | Elétrica e montagem</title>
+<meta name="description" content="ProntoLar Serviços: elétrica e montagem de móveis. Peça seu orçamento pelo WhatsApp.">
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700&family=Exo+2:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--fundo:#070b17;--texto:#e6edff;--vidro:#ffffff0d;--linha:#7fa8ff33;--ciano:#22e4ff;--violeta:#8b5cff;color-scheme:dark}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font:18px/1.6 'Exo 2',Arial,sans-serif;color:var(--texto);background:var(--fundo) linear-gradient(#7fa8ff12 1px,transparent 1px),linear-gradient(90deg,#7fa8ff12 1px,transparent 1px);background-size:44px 44px}
+h1,h2,h3,.marca{font-family:Orbitron,Arial,sans-serif;line-height:1.2}
+h1{font-size:clamp(1.8rem,6vw,3.3rem);margin-bottom:18px;text-shadow:0 0 28px #22e4ff66}
+h2{font-size:1.6rem;margin-bottom:26px}
+.area{max-width:960px;margin:auto;padding:0 20px}
+nav{position:sticky;top:0;z-index:5;background:#070b17cc;backdrop-filter:blur(10px);border-bottom:1px solid var(--linha)}
+nav .area{display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;align-items:center;padding-top:14px;padding-bottom:14px}
+.marca{font-size:1.2rem;color:var(--ciano)}
+.marca span{color:var(--texto)}
+nav a{color:var(--texto);text-decoration:none;margin-right:16px}
+header{padding:96px 0 80px;background:radial-gradient(circle at 80% 20%,#8b5cff55,transparent 55%),radial-gradient(circle at 10% 90%,#22e4ff33,transparent 50%)}
+header p{max-width:52ch}
+.botao{display:inline-block;background:linear-gradient(90deg,var(--ciano),#a98bff);color:#070b17;font-weight:600;text-decoration:none;padding:14px 28px;border-radius:40px;margin-top:24px;box-shadow:0 0 24px #22e4ff55}
+a:focus-visible{outline:3px solid var(--ciano);outline-offset:3px}
+section{padding:56px 0}
+.grade{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.cartao{background:var(--vidro);border:1px solid var(--linha);border-radius:16px;padding:24px;transition:.25s}
+.cartao:hover,.cartao:focus-within{border-color:var(--ciano);box-shadow:0 0 26px #22e4ff44;transform:translateY(-4px)}
+.cartao h3{color:var(--ciano)}
+.cartao a{color:var(--texto);font-weight:600}
+ol{padding-left:22px}
+li::marker{color:var(--ciano)}
+.sobre{max-width:65ch}
+footer{border-top:1px solid var(--linha);padding:32px 0;text-align:center}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+header{position:relative;overflow:hidden;min-height:520px}
+header .area{position:relative;z-index:2}
+.fundo{position:absolute;inset:0;background:center/cover no-repeat;opacity:0;transition:opacity 1.2s}
+.fundo.ativa{opacity:1}
+.fundo::after{content:"";position:absolute;inset:0;background:#070b17b3}
+</style>
+</head>
+<body>
+<nav><div class="area">
+  <div class="marca">ProntoLar <span>Serviços</span></div>
+  <div><a href="#servicos">Serviços</a><a href="#sobre">Sobre</a><a href="#contato">Contato</a></div>
+</div></nav>
+
+<header><div class="area">
+  <h1>Sua casa pronta, do reparo ao acabamento</h1>
+  <p>Elétrica e montagem de móveis em sua região.</p>
+  <a class="botao" data-msg="Olá, ProntoLar! Quero um orçamento.">Pedir orçamento no WhatsApp</a>
+</div></header>
+
+<main>
+<section id="servicos"><div class="area">
+  <h2>Nossos serviços</h2>
+  <div class="grade">
+    <div class="cartao"><h3>Elétrica</h3><p>Tomadas, interruptores, luminárias, chuveiro e ventilador de teto.</p><a data-msg="Olá, quero um orçamento de elétrica.">Orçar elétrica</a></div>
+    <div class="cartao"><h3>Montagem</h3><p>Montagem e desmontagem de móveis, suportes de TV e prateleiras.</p><a data-msg="Olá, quero um orçamento de montagem.">Orçar montagem</a></div>
+     </div>
+</div></section>
+
+<section><div class="area">
+  <h2>Como funciona</h2>
+  <ol>
+    <li>Envie uma foto e a descrição do serviço pelo WhatsApp.</li>
+    <li>Receba o orçamento antes de começar.</li>
+    <li>Agende o dia que for melhor para você.</li>
+  </ol>
+</div></section>
+
+<section id="sobre"><div class="area sobre">
+  <h2>Sobre a ProntoLar</h2>
+  <p>A ProntoLar Serviços cuida de reparos, instalações e acabamentos residenciais. Quem atende você é o Leilton, o próprio profissional que executa o serviço.</p>
+  <p>Nosso compromisso é combinar o preço antes, respeitar o horário marcado, trabalhar com capricho e deixar o local limpo.</p>
+</div></section>
+
+<section id="contato"><div class="area">
+  <h2>Fale com a ProntoLar</h2>
+  <p>Atendimento em sua região.</p>
+  <a class="botao" data-msg="Olá, ProntoLar! Quero um orçamento.">Chamar no WhatsApp</a>
+</div></section>
+</main>
+
+<footer><div class="area">ProntoLar Serviços</div></footer>
+
+<script>
+// TROQUE pelo seu número: 55 + DDD + número, só dígitos
+const WHATSAPP = "5522981529501";
+document.querySelectorAll("[data-msg]").forEach(a => {
+  a.href = "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(a.dataset.msg);
+  a.target = "_blank";
+  a.rel = "noopener";
+});
+
+// FOTOS DO CARROSSEL: coloque as imagens na mesma pasta deste arquivo
+const FOTOS = ["foto1.jpg", "foto2.jpg", "foto3.jpg", "foto4.jpg"];
+const topo = document.querySelector("header");
+const slides = [];
+let atual = 0;
+FOTOS.forEach(nome => {
+  const img = new Image();
+  img.onload = () => {
+    const div = document.createElement("div");
+    div.className = "fundo" + (slides.length ? "" : " ativa");
+    div.style.backgroundImage = 'url("' + nome + '")';
+    topo.prepend(div);
+    slides.push(div);
+  };
+  img.src = nome;
+});
+setInterval(() => {
+  if (slides.length < 2) return;
+  slides[atual].classList.remove("ativa");
+  atual = (atual + 1) % slides.length;
+  slides[atual].classList.add("ativa");
+}, 5000);
+</script>
+</body>
+</html>
